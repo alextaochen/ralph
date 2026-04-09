@@ -1,0 +1,19 @@
+{
+  "name": "example-task",
+  "branchName": "ralph/example",
+  "stories": [
+    {
+      "id": "US-001",
+      "title": "Example Story",
+      "status": "done",
+      "passes": true,
+      "notes": "Optional implementation notes"
+    }
+  ],
+  " Ralph": {
+    "lastUpdate": "2024-01-01T00:00:00Z",
+    "tool": "opencode",
+    "iterations": 0,
+    "status": "running"
+  }
+}
